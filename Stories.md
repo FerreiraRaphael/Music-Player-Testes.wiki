@@ -3,7 +3,7 @@
 * HU01 - Como Usuário gostaria de me conectar no sistema com minha conta do google
 * HU02 - Como Usuário gostaria de fazer posts
 * HU03 - Como Usuário gostaria de linkar músicas do soundcloud ao meu post, pelo link da música
-* HU04 - Como visitante gostaria de ouvir as músicas linkadas nos posts
+* HU04 - Como visitante gostaria de ouvir as músicas nos posts
 * HU05 - Como visitante gostaria de enfileirar as músicas dos posts em uma playlist
 * HU06 - Como visitante gostaria de ver o meu histórico de músicas já ouvidas
 * HU07 - Como visitante gostaria de ver qual música está tocando e quem é o artista
